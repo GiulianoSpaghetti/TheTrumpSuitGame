@@ -59,6 +59,12 @@ Il nonnino secondo di mano non ha né denari né come sopratagliare, non può pr
 E' questo il motto registrato, in entrambe le sue forme.
 Negli anni 2000 capitava a casa grazie alla wxbriscola, oggi può capitare per la strada.
 
+
+## Le regole per vincere
+Se si è primo di mano alla prima giocata giocare un carico, perché in 3 carte é improbabile che gli sia uscita una briscola dopo no.
+Se si è primo di mano gli 8 ed i 9 al livello 3 devono essere dati per rendere il gioco più impepato, perché il livello 3 decide se prenderseli o meno, mnre il 10 lo prende sempre.
+Alle ultime tre giocate, se si è il primo di mano bisogna giocare la carta di maggior peso, così da inebolire l'avversario.
+
 ## Video di presentazione per Windows
 
 https://youtu.be/_-BLVqwIF7I
