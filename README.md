@@ -6,7 +6,7 @@
 
 Il secondo software in Maui che secondo Google non crasha.
 
-Questo gioco dimostra che la teoria dei giochi è vera: l'algorimo brevettato funziona su tutti i giochi di carte senza piatto.
+La teoria dei giochi è falsa: il tressette, per dirne una, non è matematica, ma logica, perché bisogna ammazzare l'asso.
 
 Il primo prodotto distribuito di terze parti ad usare il LINQ.
 
@@ -22,8 +22,6 @@ Il primo progetto nel mondo in maui ad essere compilato con le github actions.
 
 ![Napoli-Logo](https://github.com/user-attachments/assets/8163c808-62d3-40d3-bce3-0957e57bc26a)
 ![made in parco grifeo](https://github.com/user-attachments/assets/fadbf046-aeae-4f11-bda4-eb332c701d56)
-
-Best used on android 16.1.
 
 ## TrumpSuitGame
 Quello che avete davanti non è il gioco della briscola come si intende oggi, perché oggi tutti i simulatori di briscola dicono "hai preso l'asso, bravo" e finisce lì. Quello che avete davanti è un simulatore equo e professionale, con punteggio aggiornato in tempo reale, in modo da poter decidere se "rischiare" o meno coscientemente, scritto in maui, internazionalizzato in inglese, francese, spagnolo, tedesco, italiano e portoghese.
@@ -62,7 +60,7 @@ Negli anni 2000 capitava a casa grazie alla wxbriscola, oggi può capitare per l
 
 ## Le regole per vincere
 Se si è primo di mano alla prima giocata giocare un carico, perché in 3 carte é improbabile che gli sia uscita una briscola dopo no.
-Se si è primo di mano gli 8 ed i 9 al livello 3 devono essere dati per rendere il gioco più impepato, perché il livello 3 decide se prenderseli o meno, mnre il 10 lo prende sempre.
+Se si è primo di mano gli 8 ed i 9 al livello 3 devono essere dati per rendere il gioco più impepato, perché il livello 3 decide se prenderseli o meno, mnre il 10 lo prende sempre e se si è secondi di mano bisogna rispondere colpo su colpo.
 Alle ultime tre giocate, se si è il primo di mano bisogna giocare la carta di maggior peso, così da inebolire l'avversario.
 
 ## Video di presentazione per Windows
@@ -143,7 +141,6 @@ basandosi solo sui carichi si rischia di perdere, perché
 Per windows i package msix sono platform indepedent ed in IL, per cui è sufficiente scaricarsi il nuovo dotnet framework runtime e reinstallarsi il pacchetto per ottenere il codice binario ottimizzato con le ultime patch.
 
 ## Bug noti
-Per windows serve il dotnet 9.0.4, perché è il primo su cui il linq funziona.
 
 Se buttate il computer dalla finestra potrebbe non aprirsi più il software xD
 
@@ -153,41 +150,10 @@ Se il cellulare finisce sotto un tram risulta impossibile avviare il software xD
 
 Dal punto di vista tecnico, usare sempre le stesse variabili static per salvare i dati è già un'ottimizzazione ed è stato deciso di escludere le variabili static dal garbage collector per piegare questa ottimizzazione perché oramai l'ottimizzazione la fa il compilatore.
 
-Quello che è successo è che cugino bruno e amica francesca (non la mia "francesca"), hanno scoperto che utilizzando le variabili static il cellulare andava in out of memory dopo appena 7 partite consecutive, e la mia francesca ha capito che l'ottimizzazione static è stata bannata a partire da dotnet 8.0.4.
+Quello che è successo è che cugino bruno e amica francesca (non la mia "francesca" e neanche jessico calcetto), hanno scoperto che utilizzando le variabili static il cellulare andava in out of memory dopo appena 7 partite consecutive, e la mia francesca ha capito che l'ottimizzazione static è stata bannata a partire da dotnet 8.0.4.
 
 Ora su android non va in out of memory, ma rallenta.
 
 ## Donazioni
 
 http://numerone.altervista.org/donazioni.php
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
